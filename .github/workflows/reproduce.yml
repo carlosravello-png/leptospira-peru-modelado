@@ -1,0 +1,34 @@
+name: reproduce
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install locked dependencies
+        run: pip install -r requirements-lock.txt
+
+      - name: Check inputs, code and archived outputs
+        run: sha256sum -c SHA256SUMS
+
+      - name: Run m1 (meta-analysis)
+        run: python src/m1_base.py
+
+      - name: Run m2 (transportability)
+        run: python src/m2_multiplicador.py
+
+      - name: Check regenerated outputs
+        run: sha256sum -c SHA256SUMS

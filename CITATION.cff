@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Si utiliza este repositorio, cítelo como se indica."
+title: "leptospira-peru-modelado: modelado reproducible de la seroprevalencia de Leptospira en perros del Perú y transportabilidad del efecto de El Niño costero"
+type: software
+version: "1.0"
+date-released: "2026-09-28"
+doi: 10.5281/zenodo.23024275
+repository-code: "https://github.com/carlosravello-png/leptospira-peru-modelado"
+authors:
+  - family-names: Ravello Joo
+    given-names: Carlos Eduardo
+    orcid: "https://orcid.org/0009-0007-5631-7436"
+    affiliation: "Zoovet Travel, Perú"
+license: MIT
+keywords:
+  - leptospirosis
+  - perros
+  - Perú
+  - El Niño
+  - metaanálisis
+  - reproducibilidad
+references:
+  - type: article
+    title: "El perro de vida libre como centinela de leptospirosis humana tras el evento El Niño costero: inferencia a partir de la evidencia peruana"
+    authors:
+      - family-names: Camacho García
+        given-names: Jessica Ysabel
+        orcid: "https://orcid.org/0009-0002-6837-5311"
+    year: 2026
+    doi: 10.5281/zenodo.23023822
