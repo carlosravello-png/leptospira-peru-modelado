@@ -14,6 +14,8 @@ Reproducible modelling of *Leptospira* spp. seroprevalence in dogs in Peru (2003
 
 The purpose of this repository is that anyone can reproduce every number in the article and verify it by cryptographic digest.
 
+> **Revision in progress (v2.0).** An external audit of v1.0 is being addressed. The state of the work, the decisions taken and the open questions are in [`revision-v2.0/`](revision-v2.0/README.md). v1.0 below remains the archived version.
+
 > **Language note.** The article is available in English, Spanish and French. The code, its comments, the file and column names and the generated reports are in Spanish, as originally written; they are not translated so that their digests stay identical to the archived version. The analysis protocol is available in both languages: [`PROTOCOL.md`](PROTOCOL.md) (English translation) and [`PROTOCOLO.md`](PROTOCOLO.md) (original, authoritative).
 
 ## Main results (from the article)
@@ -125,6 +127,8 @@ Modelado reproducible de la seroprevalencia de *Leptospira* spp. en perros del P
 | Autores | Jessica Ysabel Camacho García · ORCID [0009-0002-6837-5311](https://orcid.org/0009-0002-6837-5311) — Carlos Eduardo Ravello Joo · ORCID [0009-0007-5631-7436](https://orcid.org/0009-0007-5631-7436) |
 
 El objetivo del repositorio es que cualquier persona pueda reproducir cada número del artículo y verificarlo por resumen criptográfico.
+
+> **Revisión en curso (v2.0).** Se está atendiendo una auditoría externa de la v1.0. El estado del trabajo, las decisiones tomadas y las preguntas abiertas están en [`revision-v2.0/`](revision-v2.0/README.md). La v1.0 que se describe abajo sigue siendo la versión archivada.
 
 > **Nota de idioma.** El artículo está en inglés, español y francés. El código, sus comentarios, los nombres de ficheros y columnas y los informes generados están en español, como se escribieron; no se traducen para que sus resúmenes sigan siendo idénticos a los de la versión archivada. El protocolo está en los dos idiomas: [`PROTOCOLO.md`](PROTOCOLO.md) (original, el que manda) y [`PROTOCOL.md`](PROTOCOL.md) (traducción al inglés).
 
