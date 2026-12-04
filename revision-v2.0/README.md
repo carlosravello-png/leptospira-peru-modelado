@@ -49,12 +49,12 @@ Esta carpeta existe para que cualquier persona o IA que llegue al proyecto sepa 
 
 ## Estado de los issues (4-dic-2026)
 
-Ninguno está cerrado: se cierran con el commit que aplica la corrección. La numeración de la v2.0 es la de `04-ISSUES-v2.0.md`.
+Números de GitHub. Ninguno está cerrado: se cierran con el commit que aplica la corrección (`Fixes #N`). Los issues de la v2.0 son los #14–#37, en el mismo orden que `04-ISSUES-v2.0.md` (el punto k del archivo es el issue #(13+k)).
 
 | Estado | Issues |
 |---|---|
-| Resueltos en evidencia, falta aplicarlos | v2.0 #9 (Rondón), #10 (Céspedes 347), #8 (lectura por resumen), #7 (Serrano al control); v1.1 #3 (salvo García 2016) |
-| Decididos, falta aplicarlos | v1.1 #11 (statsmodels); v2.0 #12 (esquema del CSV) |
-| En curso | v1.1 #5 y v2.0 #14 (PRISMA); v2.0 #15 (riesgo de sesgo) |
-| Esperan a los autores | v2.0 #5 (tendencia 2014–2016, enfoque de El Niño), #16–#18 (clínicos); v1.1 #9 (autoría) |
-| Sin empezar | v2.0 #1–#4, #6, #11, #13, #19–#24; v1.1 #1, #2, #4, #6–#8, #10, #12, #13 |
+| Resueltos en evidencia, falta aplicarlos | #22 (Rondón → Carlos Erazo 2023), #23 (Céspedes 347), #21 (lectura por resumen), #20 (Serrano al control), #3 (referencias de tesis, salvo García 2016) |
+| Decididos, falta aplicarlos | #8 (statsmodels), #25 (esquema del CSV y columnas nuevas) |
+| En curso | #12 y #27 (PRISMA), #28 (riesgo de sesgo y segundo revisor) |
+| Esperan a los autores | #18 (tendencia 2014–2016, enfoque de El Niño), #29–#31 (clínicos), #6 (autoría) |
+| Sin empezar | #14–#17, #19, #24, #26, #32–#37; #1, #2, #4, #5, #7, #9, #10, #11, #13 |
