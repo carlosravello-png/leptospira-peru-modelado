@@ -93,6 +93,8 @@ The source documents are not redistributed. Each one is identified in the `fuent
 
 ## Archiving and versions
 
+Long-term source code preservation (Software Heritage): [`swh:1:dir:41f258a8e61a5af40aabb2277bc0c2efd95aadf9`](https://archive.softwareheritage.org/swh:1:dir:41f258a8e61a5af40aabb2277bc0c2efd95aadf9;origin=https://github.com/carlosravello-png/leptospira-peru-modelado;visit=swh:1:snp:06660c61d7c72324ec6d0592289e76b7fdcbee6c;anchor=swh:1:rev:f1f82cc22bcd85aaef406f1c9f28fe268f3d1542)
+
 GitHub is the working copy. Each release is archived on Zenodo as a new version of the same record, so all versions share the concept DOI [10.5281/zenodo.23024274](https://doi.org/10.5281/zenodo.23024274) and each has its own version DOI. Cite the DOI, not the GitHub URL.
 
 ## Development
@@ -206,6 +208,8 @@ Además, cada módulo se verificó por reimplementación independiente del cálc
 Los documentos fuente no se redistribuyen. Se identifican en la columna `fuente_verificada` del fichero de extracción con su localizador (DOI, handle de repositorio o registro RENATI/ALICIA) y, cuando se revisó un PDF, con su SHA-256. Serrano-Martínez et al. 2020: https://doi.org/10.15381/rivep.v31i4.19018.
 
 ## Archivo y versiones
+
+Preservación permanente del código fuente (Software Heritage): [`swh:1:dir:41f258a8e61a5af40aabb2277bc0c2efd95aadf9`](https://archive.softwareheritage.org/swh:1:dir:41f258a8e61a5af40aabb2277bc0c2efd95aadf9;origin=https://github.com/carlosravello-png/leptospira-peru-modelado;visit=swh:1:snp:06660c61d7c72324ec6d0592289e76b7fdcbee6c;anchor=swh:1:rev:f1f82cc22bcd85aaef406f1c9f28fe268f3d1542)
 
 GitHub es la copia de trabajo. Cada versión publicada se archiva en Zenodo como nueva versión del mismo registro, de modo que todas comparten el DOI de concepto [10.5281/zenodo.23024274](https://doi.org/10.5281/zenodo.23024274) y cada una tiene su DOI de versión. Se cita el DOI, no la URL de GitHub.
 
